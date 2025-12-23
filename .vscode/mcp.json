@@ -1,0 +1,10 @@
+{
+	"servers": {
+		"svelte": {
+			"type": "stdio",
+			"command": "pnpx",
+			"args": ["@sveltejs/mcp"]
+		}
+	},
+	"inputs": []
+}
