@@ -12,11 +12,7 @@
 	const rawThemeScript = `<script>
 		const setTheme = localStorage.getItem("base:theme");
 		const system = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-		const theme = setTheme || system;
-
-		document.documentElement.classList.remove("light", "dark");
-		document.documentElement.classList.add(theme);
-		document.documentElement.setAttribute("data-theme", theme);
+		document.documentElement.setAttribute("data-theme", setTheme || system);
 	</${"script"}>`;
 </script>
 
