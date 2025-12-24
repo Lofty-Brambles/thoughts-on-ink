@@ -14,8 +14,16 @@
 		font-display: swap;
 	}
 
+	/* @TODO: Check this fontaine generation */
 	:root {
-		--font-hyperlegible: "hyperlegible", "hyperlegible fallback";
-		--font-boorsok: "boorsok", "boorsok fallback";
+		--font-hyperlegible:
+			"hyperlegible", "hyperlegible fallback", system-ui, -apple-system, BlinkMacSystemFont,
+			Segoe UI, Arial, Noto Sans, sans-serif;
+		--font-boorsok:
+			"boorsok", "boorsok fallback", system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial,
+			Noto Sans, sans-serif;
+		--fonts-mono:
+			ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
+			monospace;
 	}
 </style>

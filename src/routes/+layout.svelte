@@ -21,7 +21,7 @@
 	{@html rawThemeScript}
 	<FontManager />
 	<link rel="icon" href={favicon} />
-	<SEO />
+	<SEO {...page.data.seoObject} />
 </svelte:head>
 
 {@render children()}
