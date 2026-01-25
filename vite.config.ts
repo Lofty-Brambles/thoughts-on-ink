@@ -1,6 +1,5 @@
 import devtoolsJson from "vite-plugin-devtools-json";
 import { defineConfig } from "vitest/config";
-import { playwright } from "@vitest/browser-playwright";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { FontaineTransform, type FontaineTransformOptions } from "fontaine";
 

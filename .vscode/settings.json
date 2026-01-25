@@ -1,0 +1,12 @@
+{
+  "cssvar.ignore": [],
+  "cssvar.extensions": ["css", "svelte"],
+	"cssvar.files": [
+		"./node_modules/open-props/open-props.min.css"
+		// "assets/styles/variables.css"
+	],
+  "emmet.includeLanguages": {
+    "postcss": "css"
+  },
+  
+}
